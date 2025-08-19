@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emi calculator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="main">
+        <div class="content">
+            <div class="calculatorbox">
+                <h1>EMI CALCULATOR</h1>
+            </div>
+            <div class="inputbox">
+                <label for="p">Loan Amt(Rs)</label>
+                <input id="p" type="number" placeholder="Enter Your Principal Amount in Rs">
+            </div>
+            <div class="inputbox">
+                <label for="n">Tenure(Yrs)</label>
+                <input id="n" type="number" placeholder="Enter  No.Of Years">
+            </div>
+            <div class="inputbox">
+                <label for="r">Interest rate (% per Annum)</label>
+                <input id="r" type="number" placeholder="Enter  Interest rate">
+            </div>
+            <button onclick="emiCalc()">Calculate EMI</button>
+            <div class="results">
+                 
+                 <p id="result">Monthly EMI:</p>
+                 <p id="Interest">Total interest:</p>
+                 <p id="Total">Total Payment</p>
+            </div>
+        </div>
+    </div>
+    <script src="./emi.js"></script>
+</body>
+</html>
